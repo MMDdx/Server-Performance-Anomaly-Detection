@@ -1,0 +1,47 @@
+{
+  "model": "if_full",
+  "title_fa": "Isolation Forest (خام + ویژگی‌های زمانی)",
+  "threshold_policy": "99th percentile of train anomaly scores (contamination=0.01)",
+  "random_state": 42,
+  "point": {
+    "n_points": 23703,
+    "n_true_anomalies": 817,
+    "n_predicted_anomalies": 454,
+    "precision": 0.5814977973568282,
+    "recall": 0.32313341493268055,
+    "f1": 0.4154209284028324,
+    "confusion": {
+      "tn": 22696,
+      "fp": 190,
+      "fn": 553,
+      "tp": 264
+    },
+    "n_true_positives": 264,
+    "n_false_positives": 190,
+    "n_false_negatives": 553,
+    "n_true_negatives": 22696,
+    "pr_auc": 0.423213456591736,
+    "roc_auc": 0.8347179479664574
+  },
+  "event": {
+    "n_true_events": 12,
+    "n_pred_events": 127,
+    "n_detected_true_events": 12,
+    "n_correct_pred_events": 58,
+    "event_recall": 1.0,
+    "event_precision": 0.4566929133858268,
+    "event_f1": 0.6270270270270271
+  },
+  "point_adjusted": {
+    "point_adjusted_precision": 0.8113207547169812,
+    "point_adjusted_recall": 1.0,
+    "point_adjusted_f1": 0.8958333333333334
+  },
+  "threshold": 0.5746421506161438,
+  "params": {
+    "n_estimators": 200,
+    "max_samples": 256,
+    "contamination": 0.01,
+    "random_state": 42
+  }
+}

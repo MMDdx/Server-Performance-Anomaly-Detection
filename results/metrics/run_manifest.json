@@ -1,0 +1,38 @@
+{
+  "entity": "machine-1-3",
+  "generated_at_utc": "2026-12-28T14:08:40+00:00",
+  "seed": 42,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.5.2",
+    "matplotlib": "3.9.2"
+  },
+  "artifacts": {
+    "machine-1-3_train.parquet": {
+      "sha256_16": "3ff42f298ee550ea",
+      "bytes": 1276714
+    },
+    "machine-1-3_test.parquet": {
+      "sha256_16": "076d9e73d7e228e1",
+      "bytes": 1291479
+    },
+    "machine-1-3_test_predictions.parquet": {
+      "sha256_16": "90cd3ee413cbc137",
+      "bytes": 650276
+    },
+    "zscore_baseline.joblib": {
+      "sha256_16": "61f53dd9528e1d5e",
+      "bytes": 1299
+    },
+    "if_raw.joblib": {
+      "sha256_16": "a84a757d0456e577",
+      "bytes": 2382744
+    },
+    "if_full.joblib": {
+      "sha256_16": "88a1bfc6fcd2aa09",
+      "bytes": 2071448
+    }
+  }
+}

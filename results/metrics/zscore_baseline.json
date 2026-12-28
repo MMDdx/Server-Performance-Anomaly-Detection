@@ -1,0 +1,40 @@
+{
+  "model": "zscore_baseline",
+  "title_fa": "خط پایه آماری (Z-Score, k=3)",
+  "threshold_policy": "classic 3-sigma any-feature rule on train-standardised metrics",
+  "random_state": 42,
+  "point": {
+    "n_points": 23703,
+    "n_true_anomalies": 817,
+    "n_predicted_anomalies": 3723,
+    "precision": 0.10663443459575611,
+    "recall": 0.48592411260709917,
+    "f1": 0.1748898678414097,
+    "confusion": {
+      "tn": 19560,
+      "fp": 3326,
+      "fn": 420,
+      "tp": 397
+    },
+    "n_true_positives": 397,
+    "n_false_positives": 3326,
+    "n_false_negatives": 420,
+    "n_true_negatives": 19560,
+    "pr_auc": 0.15377848269021482,
+    "roc_auc": 0.683832943039156
+  },
+  "event": {
+    "n_true_events": 12,
+    "n_pred_events": 481,
+    "n_detected_true_events": 12,
+    "n_correct_pred_events": 93,
+    "event_recall": 1.0,
+    "event_precision": 0.19334719334719336,
+    "event_f1": 0.32404181184668995
+  },
+  "point_adjusted": {
+    "point_adjusted_precision": 0.19720009654839488,
+    "point_adjusted_recall": 1.0,
+    "point_adjusted_f1": 0.3294354838709677
+  }
+}
