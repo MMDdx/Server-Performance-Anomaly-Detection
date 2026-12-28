@@ -1,0 +1,70 @@
+{
+  "entity": "machine-1-3",
+  "source": "https://github.com/NetManAIOps/OmniAnomaly (ServerMachineDataset)",
+  "files": {
+    "train": {
+      "path": "data/raw/train/machine-1-3.txt",
+      "bytes": 8106084
+    },
+    "test": {
+      "path": "data/raw/test/machine-1-3.txt",
+      "bytes": 8106426
+    },
+    "test_label": {
+      "path": "data/raw/test_label/machine-1-3.txt",
+      "bytes": 47406
+    },
+    "interpretation_label": {
+      "path": "data/raw/interpretation_label/machine-1-3.txt",
+      "bytes": 352
+    }
+  },
+  "train": {
+    "rows": 23702,
+    "columns": 38
+  },
+  "test": {
+    "rows": 23703,
+    "columns": 38
+  },
+  "labels": {
+    "rows": 23703,
+    "anomalies": 817,
+    "anomaly_rate_percent": 3.4468,
+    "values_binary": true,
+    "aligned_with_test": true
+  },
+  "quality": {
+    "missing_values": 0,
+    "infinite_values": 0,
+    "duplicate_rows": 0,
+    "constant_columns": [
+      "total_mem",
+      "in_errs",
+      "udp_rcv_buf_errs",
+      "udp_snd_buf_errs"
+    ],
+    "value_range": [
+      0.0,
+      1.0
+    ],
+    "pre_normalized": true
+  },
+  "interpretation": {
+    "n_events_listed": 11,
+    "covered_anomaly_points": 805,
+    "uncovered_anomaly_points": 12,
+    "uncovered_segments": [
+      [
+        18460,
+        18470
+      ],
+      [
+        23019,
+        23019
+      ]
+    ],
+    "end_index_convention": "exclusive for 10 of 11 listed events; the final listed event 22923-23019 misses the labelled point 23019 (end appears inclusive); the label event 18460-18470 has no interpretation entry at all"
+  },
+  "metric_names_source": "فایل‌های خام SMD فاقد سطر عنوان (header) هستند. نام ۳۸ متریک مطابق پاسخ منتشرشده از سوی نویسندهٔ مجموعه‌داده است که در مستندات جامعهٔ کاربری (مقالهٔ CSDN شناسهٔ 137631660، نقل قول مستقیم پاسخ نویسنده) بازتولید شده است. ترتیب نام‌ها با یک فایل رسمی عنوان‌دار قابل راستی‌آزمایی مستقل نیست، زیرا چنین فایلی منتشر نشده؛ بنابراین این نام‌ها «برچسب‌های حداکثر تلاش» هستند و این محدودیت در مستندات پروژه صریحاً ثبت شده است. منبع اصلی مجموعه‌داده: Su et al., KDD 2019 - github.com/NetManAIOps/OmniAnomaly"
+}
