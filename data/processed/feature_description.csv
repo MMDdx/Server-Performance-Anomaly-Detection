@@ -1,0 +1,137 @@
+feature,family,description
+cpu_r,raw,مقدار خام استانداردشدهٔ متریک cpu_r در همان دقیقه
+load_1,raw,مقدار خام استانداردشدهٔ متریک load_1 در همان دقیقه
+load_5,raw,مقدار خام استانداردشدهٔ متریک load_5 در همان دقیقه
+load_15,raw,مقدار خام استانداردشدهٔ متریک load_15 در همان دقیقه
+mem_shmem,raw,مقدار خام استانداردشدهٔ متریک mem_shmem در همان دقیقه
+mem_u,raw,مقدار خام استانداردشدهٔ متریک mem_u در همان دقیقه
+mem_u_e,raw,مقدار خام استانداردشدهٔ متریک mem_u_e در همان دقیقه
+disk_q,raw,مقدار خام استانداردشدهٔ متریک disk_q در همان دقیقه
+disk_r,raw,مقدار خام استانداردشدهٔ متریک disk_r در همان دقیقه
+disk_rb,raw,مقدار خام استانداردشدهٔ متریک disk_rb در همان دقیقه
+disk_svc,raw,مقدار خام استانداردشدهٔ متریک disk_svc در همان دقیقه
+disk_u,raw,مقدار خام استانداردشدهٔ متریک disk_u در همان دقیقه
+disk_w,raw,مقدار خام استانداردشدهٔ متریک disk_w در همان دقیقه
+disk_wa,raw,مقدار خام استانداردشدهٔ متریک disk_wa در همان دقیقه
+disk_wb,raw,مقدار خام استانداردشدهٔ متریک disk_wb در همان دقیقه
+si,raw,مقدار خام استانداردشدهٔ متریک si در همان دقیقه
+so,raw,مقدار خام استانداردشدهٔ متریک so در همان دقیقه
+eth1_fi,raw,مقدار خام استانداردشدهٔ متریک eth1_fi در همان دقیقه
+eth1_fo,raw,مقدار خام استانداردشدهٔ متریک eth1_fo در همان دقیقه
+eth1_pi,raw,مقدار خام استانداردشدهٔ متریک eth1_pi در همان دقیقه
+eth1_po,raw,مقدار خام استانداردشدهٔ متریک eth1_po در همان دقیقه
+tcp_tw,raw,مقدار خام استانداردشدهٔ متریک tcp_tw در همان دقیقه
+tcp_use,raw,مقدار خام استانداردشدهٔ متریک tcp_use در همان دقیقه
+active_opens,raw,مقدار خام استانداردشدهٔ متریک active_opens در همان دقیقه
+curr_estab,raw,مقدار خام استانداردشدهٔ متریک curr_estab در همان دقیقه
+in_segs,raw,مقدار خام استانداردشدهٔ متریک in_segs در همان دقیقه
+listen_overflows,raw,مقدار خام استانداردشدهٔ متریک listen_overflows در همان دقیقه
+out_rsts,raw,مقدار خام استانداردشدهٔ متریک out_rsts در همان دقیقه
+out_segs,raw,مقدار خام استانداردشدهٔ متریک out_segs در همان دقیقه
+passive_opens,raw,مقدار خام استانداردشدهٔ متریک passive_opens در همان دقیقه
+retransegs,raw,مقدار خام استانداردشدهٔ متریک retransegs در همان دقیقه
+tcp_timeouts,raw,مقدار خام استانداردشدهٔ متریک tcp_timeouts در همان دقیقه
+udp_in_dg,raw,مقدار خام استانداردشدهٔ متریک udp_in_dg در همان دقیقه
+udp_out_dg,raw,مقدار خام استانداردشدهٔ متریک udp_out_dg در همان دقیقه
+cpu_r_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+cpu_r_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+cpu_r_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+load_1_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+load_1_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+load_1_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+load_5_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+load_5_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+load_5_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+load_15_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+load_15_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+load_15_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+mem_shmem_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+mem_shmem_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+mem_shmem_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+mem_u_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+mem_u_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+mem_u_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+mem_u_e_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+mem_u_e_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+mem_u_e_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_q_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_q_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_q_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_r_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_r_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_r_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_rb_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_rb_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_rb_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_svc_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_svc_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_svc_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_u_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_u_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_u_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_w_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_w_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_w_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_wa_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_wa_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_wa_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+disk_wb_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_wb_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+disk_wb_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+si_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+si_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+si_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+so_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+so_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+so_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+eth1_fi_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_fi_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_fi_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+eth1_fo_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_fo_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_fo_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+eth1_pi_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_pi_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_pi_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+eth1_po_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_po_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+eth1_po_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+tcp_tw_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+tcp_tw_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+tcp_tw_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+tcp_use_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+tcp_use_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+tcp_use_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+active_opens_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+active_opens_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+active_opens_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+curr_estab_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+curr_estab_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+curr_estab_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+in_segs_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+in_segs_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+in_segs_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+listen_overflows_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+listen_overflows_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+listen_overflows_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+out_rsts_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+out_rsts_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+out_rsts_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+out_segs_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+out_segs_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+out_segs_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+passive_opens_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+passive_opens_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+passive_opens_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+retransegs_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+retransegs_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+retransegs_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+tcp_timeouts_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+tcp_timeouts_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+tcp_timeouts_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+udp_in_dg_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+udp_in_dg_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+udp_in_dg_diff,difference,تفاضل نسبت به دقیقهٔ قبل
+udp_out_dg_roll_mean,rolling,میانگین متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+udp_out_dg_roll_std,rolling,انحراف معیار متحرک پس‌نگر (پنجرهٔ 10 دقیقه)
+udp_out_dg_diff,difference,تفاضل نسبت به دقیقهٔ قبل

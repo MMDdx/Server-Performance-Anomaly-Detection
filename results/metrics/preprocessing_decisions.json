@@ -1,0 +1,26 @@
+{
+  "missing_values": "none found - no imputation applied",
+  "duplicates": "no row removal: duplicate VALUES are legitimate in time series; order must be preserved",
+  "constant_columns_removed": [
+    "total_mem",
+    "in_errs",
+    "udp_rcv_buf_errs",
+    "udp_snd_buf_errs"
+  ],
+  "n_informative_metrics": 34,
+  "scaling": "StandardScaler fitted on train only, applied unchanged to test",
+  "engineered_features": {
+    "window_minutes": 10,
+    "families": [
+      "roll_mean (trailing)",
+      "roll_std (trailing)",
+      "diff"
+    ],
+    "min_periods": 1,
+    "nan_policy": "remaining NaN (first-point std/diff) filled with 0",
+    "leakage_check": "verified: window at step t uses only steps <= t"
+  },
+  "n_features_raw_model": 34,
+  "n_features_full_model": 136,
+  "labels_policy": "test labels never used for fitting or thresholding"
+}
