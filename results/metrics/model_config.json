@@ -1,0 +1,23 @@
+{
+  "random_state": 42,
+  "zscore_baseline": {
+    "policy": "classic 3-sigma, any-feature rule on train-standardised metrics",
+    "threshold_k": 3.0,
+    "score": "max |z| over 34 informative metrics"
+  },
+  "if_raw": {
+    "features": "34 standardised raw metrics",
+    "n_estimators": 200,
+    "max_samples": 256,
+    "threshold_policy": "99th percentile of TRAIN anomaly scores (contamination=0.01)",
+    "threshold": 0.620017
+  },
+  "if_full": {
+    "features": "34 raw + 102 engineered (roll mean/std 10-min trailing + diff)",
+    "n_estimators": 200,
+    "max_samples": 256,
+    "threshold_policy": "99th percentile of TRAIN anomaly scores (contamination=0.01)",
+    "threshold": 0.574642
+  },
+  "labels_policy": "test labels never used for fitting or threshold selection"
+}
