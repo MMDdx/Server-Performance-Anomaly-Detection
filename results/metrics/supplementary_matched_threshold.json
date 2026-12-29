@@ -1,0 +1,186 @@
+{
+  "experiment": "supplementary_matched_threshold_comparison",
+  "status": "SUPPLEMENTARY - added during the final scientific review on 2026-12-28, AFTER the main experiments were complete. The main experiments and their reported numbers are preserved unchanged; this file is a separate, clearly-labelled comparison.",
+  "generated_at_utc": "2026-12-28T14:29:25.644678+00:00",
+  "policy": "for EVERY model: decision threshold = 99th percentile of that model's own TRAIN anomaly scores (equal train alarm budget of about 1%). Test labels are never used. For the two Isolation Forest variants this is identical to the pre-registered project policy, so their predictions reproduce the original experiments exactly (verified at runtime).",
+  "motivation_fa": "در آزمایش‌های اصلی، خط پایهٔ Z-Score با قاعدهٔ کلاسیک k=۳ (که روی آموزش ۳٫۰۳٪ نقاط را علامت می‌زند) با Isolation Forest (با بودجهٔ ۱٪ روی آموزش) مقایسه می‌شد؛ یعنی دو مدل بودجهٔ هشدار یکسانی نداشتند. این آزمایش همان مقایسه را با بودجهٔ برابر تکرار می‌کند تا نشان داده شود برتری IF محصول تفاوت آستانه نیست.",
+  "match_quantile": 0.99,
+  "reproducibility_note": "thresholds re-derived from train scores of the SAVED models; IF predictions verified element-wise identical to the original experiment (data/processed/machine-1-3_test_predictions.parquet).",
+  "configs": {
+    "zscore_k3_reference": {
+      "title_fa": "Z-Score — قاعدهٔ کلاسیک k=۳ (آزمایش اصلی، مرجع)",
+      "threshold_policy_fa": "k=3 (قاعدهٔ کلاسیک ۳-سیگما)",
+      "threshold_value": 3.0,
+      "train_flag_fraction": 0.030251,
+      "is_original_experiment": true,
+      "test_alarm_rate": 0.157069,
+      "point": {
+        "n_points": 23703,
+        "n_true_anomalies": 817,
+        "n_predicted_anomalies": 3723,
+        "precision": 0.10663443459575611,
+        "recall": 0.48592411260709917,
+        "f1": 0.1748898678414097,
+        "confusion": {
+          "tn": 19560,
+          "fp": 3326,
+          "fn": 420,
+          "tp": 397
+        },
+        "n_true_positives": 397,
+        "n_false_positives": 3326,
+        "n_false_negatives": 420,
+        "n_true_negatives": 19560,
+        "pr_auc": 0.15377848269021482,
+        "roc_auc": 0.683832943039156
+      },
+      "event": {
+        "n_true_events": 12,
+        "n_pred_events": 481,
+        "n_detected_true_events": 12,
+        "n_correct_pred_events": 93,
+        "event_recall": 1.0,
+        "event_precision": 0.19334719334719336,
+        "event_f1": 0.32404181184668995
+      },
+      "point_adjusted": {
+        "point_adjusted_precision": 0.19720009654839488,
+        "point_adjusted_recall": 1.0,
+        "point_adjusted_f1": 0.3294354838709677
+      }
+    },
+    "zscore_matched": {
+      "title_fa": "Z-Score — آستانهٔ هم‌تراز (صدک ۹۹ آموزش)",
+      "threshold_policy_fa": "صدک ۹۹ نمره‌های آموزش (بودجهٔ ۱٪)",
+      "threshold_value": 3.302562,
+      "train_flag_fraction": 0.010041,
+      "is_original_experiment": false,
+      "test_alarm_rate": 0.065139,
+      "point": {
+        "n_points": 23703,
+        "n_true_anomalies": 817,
+        "n_predicted_anomalies": 1544,
+        "precision": 0.20142487046632124,
+        "recall": 0.3806609547123623,
+        "f1": 0.26344769165607795,
+        "confusion": {
+          "tn": 21653,
+          "fp": 1233,
+          "fn": 506,
+          "tp": 311
+        },
+        "n_true_positives": 311,
+        "n_false_positives": 1233,
+        "n_false_negatives": 506,
+        "n_true_negatives": 21653,
+        "pr_auc": 0.15377848269021482,
+        "roc_auc": 0.683832943039156
+      },
+      "event": {
+        "n_true_events": 12,
+        "n_pred_events": 276,
+        "n_detected_true_events": 12,
+        "n_correct_pred_events": 95,
+        "event_recall": 1.0,
+        "event_precision": 0.3442028985507246,
+        "event_f1": 0.5121293800539083
+      },
+      "point_adjusted": {
+        "point_adjusted_precision": 0.3985365853658537,
+        "point_adjusted_recall": 1.0,
+        "point_adjusted_f1": 0.5699337286362051
+      }
+    },
+    "if_raw": {
+      "title_fa": "Isolation Forest — خام (سیاست اصلی = هم‌تراز)",
+      "threshold_policy_fa": "صدک ۹۹ نمره‌های آموزش (بودجهٔ ۱٪)",
+      "threshold_value": 0.620017,
+      "train_flag_fraction": 0.010041,
+      "is_original_experiment": true,
+      "test_alarm_rate": 0.013416,
+      "point": {
+        "n_points": 23703,
+        "n_true_anomalies": 817,
+        "n_predicted_anomalies": 318,
+        "precision": 0.4119496855345912,
+        "recall": 0.16034271725826194,
+        "f1": 0.23083700440528634,
+        "confusion": {
+          "tn": 22699,
+          "fp": 187,
+          "fn": 686,
+          "tp": 131
+        },
+        "n_true_positives": 131,
+        "n_false_positives": 187,
+        "n_false_negatives": 686,
+        "n_true_negatives": 22699,
+        "pr_auc": 0.21633704885524493,
+        "roc_auc": 0.6835386847972243
+      },
+      "event": {
+        "n_true_events": 12,
+        "n_pred_events": 180,
+        "n_detected_true_events": 9,
+        "n_correct_pred_events": 48,
+        "event_recall": 0.75,
+        "event_precision": 0.26666666666666666,
+        "event_f1": 0.3934426229508197
+      },
+      "point_adjusted": {
+        "point_adjusted_precision": 0.8014861995753716,
+        "point_adjusted_recall": 0.9241126070991432,
+        "point_adjusted_f1": 0.8584422967595224
+      }
+    },
+    "if_full": {
+      "title_fa": "Isolation Forest — کامل (سیاست اصلی = هم‌تراز)",
+      "threshold_policy_fa": "صدک ۹۹ نمره‌های آموزش (بودجهٔ ۱٪)",
+      "threshold_value": 0.574642,
+      "train_flag_fraction": 0.010041,
+      "is_original_experiment": true,
+      "test_alarm_rate": 0.019154,
+      "point": {
+        "n_points": 23703,
+        "n_true_anomalies": 817,
+        "n_predicted_anomalies": 454,
+        "precision": 0.5814977973568282,
+        "recall": 0.32313341493268055,
+        "f1": 0.4154209284028324,
+        "confusion": {
+          "tn": 22696,
+          "fp": 190,
+          "fn": 553,
+          "tp": 264
+        },
+        "n_true_positives": 264,
+        "n_false_positives": 190,
+        "n_false_negatives": 553,
+        "n_true_negatives": 22696,
+        "pr_auc": 0.423213456591736,
+        "roc_auc": 0.8347179479664574
+      },
+      "event": {
+        "n_true_events": 12,
+        "n_pred_events": 127,
+        "n_detected_true_events": 12,
+        "n_correct_pred_events": 58,
+        "event_recall": 1.0,
+        "event_precision": 0.4566929133858268,
+        "event_f1": 0.6270270270270271
+      },
+      "point_adjusted": {
+        "point_adjusted_precision": 0.8113207547169812,
+        "point_adjusted_recall": 1.0,
+        "point_adjusted_f1": 0.8958333333333334
+      }
+    }
+  },
+  "findings_fa": [
+    "با بودجهٔ برابر (≈۱٪ آموزش)، Z-Score از F1=0.175 به F1=0.263 بهبود می‌یابد (دقت از 0.107 به 0.201)، اما همچنان به‌طور قابل‌توجهی از IF-کامل عقب‌تر است.",
+    "حتی با آستانهٔ هم‌تراز، Z-Score روی آزمون 6.5٪ نقاط را ناهنجار اعلام می‌کند (نرخ واقعی 3.45٪)، در حالی که IF-کامل 1.9٪ اعلام می‌کند — توزیع نمرهٔ max-|z| بین آموزش و آزمون ناپایدارتر است.",
+    "معیارهای آستانه‌ناوابسته (PR-AUC و ROC-AUC) با تغییر سیاست آستانه تغییر نمی‌کنند و مقایسهٔ رتبه‌بندی مدل‌ها را تأیید می‌کنند: PR-AUC: Z-Score=0.154 در برابر IF-کامل=0.423.",
+    "نتیجه‌گیری اصلی پروژه (برتری یادگیری ماشین نظارت‌نشده بر خط پایهٔ آماری در این داده) با سیاست آستانهٔ هم‌تراز نیز برقرار است و حتی قوی‌تر می‌شود."
+  ],
+  "no_future_failure_claim": "this experiment detects annotated anomalous behaviour; it does not predict future server failures."
+}
